@@ -1,0 +1,20 @@
+{
+  "name": "knowledge-zk-document-vault",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Knowledge Privacy-Preserving Document Verification Vault with ZK-SNARKs, MongoDB CSFLE, Merkle Audit Ledger, Revocation Registry, and Multi-Party Authorization",
+  "scripts": {
+    "compile:circuits": "node scripts/compile-circuits.js",
+    "setup:keys": "node scripts/setup-keys.js",
+    "test:circuits": "node scripts/test-circuits.js",
+    "test:backend": "npm --prefix backend test",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev"
+  },
+  "devDependencies": {
+    "circom2": "^0.2.23",
+    "circomlib": "^2.0.5",
+    "circomlibjs": "^0.1.7",
+    "snarkjs": "^0.7.5"
+  }
+}
